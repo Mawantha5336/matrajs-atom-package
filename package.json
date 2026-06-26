@@ -1,0 +1,24 @@
+{
+  "name": "mantrajs",
+  "main": "./lib/mantrajs",
+  "version": "0.0.1",
+  "description": "Mantra JS extensions for Meteor app development",
+  "keywords": [ "meteor", "mantra", "meteorjs", "mantrajs"
+  ],
+  "activationCommands": {
+    "atom-workspace": "mantrajs:toggle"
+  },
+  "repository": "https://github.com/atom/mantrajs",
+  "license": "MIT",
+  "engines": {
+    "atom": ">=1.0.0 <2.0.0"
+  },
+  "dependencies": {
+    "atom-utils": ">=0.6.3",
+    "event-kit": "^0.8.0",
+    "lodash": "^2.4.1",
+    "space-pen": "^3.8.0",
+    "fs-extra": "^0.26.0",
+    "atom-space-pen-views": "^1.0.0"
+  }
+}
